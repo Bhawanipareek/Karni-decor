@@ -1,3 +1,8 @@
+// Automatic HTTPS Redirect
+if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+  location.replace('https:' + window.location.href.substring(window.location.protocol.length));
+}
+
 /* =========================================================
    KARNI DECOR — Master Site Scripts
    Mobile responsiveness, touch swipe, SEO/a11y & form handling

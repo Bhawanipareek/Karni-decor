@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<script>
+if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+  location.replace('https:' + window.location.href.substring(window.location.protocol.length));
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Birthday &amp; Balloon Decoration in Jaipur | Karni Decor - Moments. Memories. Karni.</title>
 <meta name="description" content="Looking for birthday decoration &amp; balloon decoration in Jaipur? Karni Decor brings beautiful home setups, romantic anniversary decor, baby shower &amp; theme parties across Mansarovar, Malviya Nagar, Vaishali Nagar &amp; all Jaipur.">

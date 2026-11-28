@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<script>
+if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+  location.replace('https:' + window.location.href.substring(window.location.protocol.length));
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Karni Decor — Balloon &amp; Event Decoration at Home | Same-Day Booking</title>
 <meta name="description" content="Book professional balloon &amp; event decoration at home across 60+ Indian cities. Birthday setups, anniversary room decor, baby shower, welcome baby &amp; wedding decor from ₹999. Verified decorators, transparent prices.">
