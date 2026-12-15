@@ -1,45 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
   <url>
     <loc>https://karnidecor.in/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/hero_celebration_decor.jpg</image:loc>
+      <image:title>Birthday and Balloon Decoration in Jaipur at Home - Karni Decor</image:title>
+      <image:caption>Same-day birthday and balloon decoration at home in Jaipur by Karni Decor starting from Rs 999</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/logo.png</image:loc>
+      <image:title>Karni Decor Jaipur Official Logo</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://karnidecor.in/jaipur.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/birthday_decor.jpg</image:loc>
+      <image:title>Birthday Decoration in Jaipur - Karni Decor</image:title>
+      <image:caption>Premium balloon arch and birthday room decoration in Jaipur across Mansarovar, Malviya Nagar, Vaishali Nagar and Jagatpura</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/anniversary_decor.jpg</image:loc>
+      <image:title>Anniversary Room Decoration in Jaipur</image:title>
+      <image:caption>Romantic candle, rose and balloon anniversary room decoration in Jaipur by Karni Decor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/baby_shower_decor.jpg</image:loc>
+      <image:title>Baby Shower Decoration in Jaipur</image:title>
+      <image:caption>Pastel balloon backdrop and floral baby shower decoration at home in Jaipur</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/kids_theme_decor.jpg</image:loc>
+      <image:title>Kids Birthday Theme Decoration in Jaipur</image:title>
+      <image:caption>Colorful cartoon, jungle, princess and superhero kids birthday decoration in Jaipur</image:caption>
+    </image:image>
   </url>
+
   <url>
     <loc>https://karnidecor.in/services.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/newborn_welcome_decor.jpg</image:loc>
+      <image:title>Welcome Baby Decoration in Jaipur</image:title>
+      <image:caption>Newborn baby welcome home decoration with pastel balloons and lights in Jaipur</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/wedding_haldi_decor.jpg</image:loc>
+      <image:title>Wedding Haldi and Mehndi Decoration in Jaipur</image:title>
+      <image:caption>Marigold floral and drape haldi mehndi home decoration in Jaipur</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/corporate_opening_decor.jpg</image:loc>
+      <image:title>Shop Opening and Corporate Balloon Decoration in Jaipur</image:title>
+      <image:caption>Balloon gate, pillars and ribbon setup for store openings and corporate events in Jaipur</image:caption>
+    </image:image>
   </url>
+
   <url>
     <loc>https://karnidecor.in/pricing.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
   <url>
     <loc>https://karnidecor.in/gallery.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/birthday_decor.jpg</image:loc>
+      <image:title>Birthday Decoration Gallery Jaipur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/anniversary_decor.jpg</image:loc>
+      <image:title>Anniversary Decoration Gallery Jaipur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/baby_shower_decor.jpg</image:loc>
+      <image:title>Baby Shower Decoration Gallery Jaipur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://karnidecor.in/images/kids_theme_decor.jpg</image:loc>
+      <image:title>Kids Theme Party Decoration Gallery Jaipur</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://karnidecor.in/contact.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+
   <url>
     <loc>https://karnidecor.in/about.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-15T23:52:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
+
 </urlset>
