@@ -319,13 +319,13 @@ document.addEventListener('DOMContentLoaded', function () {
         e.preventDefault();
         var name = (document.getElementById('name') || {}).value || 'Guest';
         var phone = (document.getElementById('phone') || {}).value || '';
-        var city = (document.getElementById('city') || {}).value || 'Not specified';
-        var occasion = (document.getElementById('occasion') || {}).value || 'Event';
+        var city = (document.getElementById('city') || {}).value || 'Jaipur';
+        var occasion = (document.getElementById('occasion') || {}).value || 'Birthday / Event';
         var date = (document.getElementById('date') || {}).value || 'Upcoming';
         var budget = (document.getElementById('budget') || {}).value || '';
         var notes = (document.getElementById('message') || {}).value || '';
 
-        var text = 'Hi Karni Decor Decor! I want to book decoration:%0A' +
+        var text = 'Hi Karni Decor! I want to book decoration:%0A' +
           '• Name: ' + encodeURIComponent(name) + '%0A' +
           '• Phone: ' + encodeURIComponent(phone) + '%0A' +
           '• Occasion: ' + encodeURIComponent(occasion) + '%0A' +
@@ -337,6 +337,18 @@ document.addEventListener('DOMContentLoaded', function () {
         window.open('https://wa.me/918741053378?text=' + text, '_blank');
       });
     }
+  }
+
+  /* ---------- Floating Desktop WhatsApp Quick-Chat Button ---------- */
+  if (!document.querySelector('.floating-wa')) {
+    var waFloat = document.createElement('a');
+    waFloat.className = 'floating-wa';
+    waFloat.href = 'https://wa.me/918741053378?text=Hi%20Karni%20Decor%2C%20I%20want%20to%20book%20birthday%20%2F%20balloon%20decoration%20in%20Jaipur';
+    waFloat.target = '_blank';
+    waFloat.rel = 'noopener';
+    waFloat.setAttribute('aria-label', 'Chat on WhatsApp with Karni Decor Jaipur');
+    waFloat.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg><span>WhatsApp Now</span>';
+    document.body.appendChild(waFloat);
   }
 
   /* ---------- City Selector Quick Jump ---------- */
